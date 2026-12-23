@@ -1,8 +1,36 @@
-# THPSource2
+# thps2-dave-mirra-freestyle-bmx
+## Tony Hawk's Pro Skater 2 – Dave Mirra Freestyle BMX Remake
+A remake of **Dave Mirra Freestyle BMX** (2000, Z-Axis), rebuilt in the **Tony Hawk's Pro Skater 2** (2000, Neversoft) engine — using THPS2's tight combo/revert scoring framework, arcade skatepark physics, and soundtrack vibe as the technical base.
 
-[![Latest release](https://badgen.net/github/release/afcurtis/THPSource2)](https://github.com/afcurtis/THPSource2/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-![Platforms: Windows 10/11 and Linux, 64-bit](https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20Linux%20(64--bit)-blue)
+## Github Treeview
+[https://treegit.macosxjs.com/?url=igiteam/thps2-dave-mirra-freestyle-bmx](https://treegit.macosxjs.com/?url=igiteam/thps2-dave-mirra-freestyle-bmx)
+
+## Github Tree Api Direct JSON
+[https://api.github.com/repos/igiteam/thps2-dave-mirra-freestyle-bmx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/thps2-dave-mirra-freestyle-bmx/git/trees/main?recursive=1)
+
+## Base Gameplay
+[![TONY HAWK'S PRO SKATER 2](https://img.youtube.com/vi/SY2dksyBIcs/maxresdefault.jpg)](https://ytembed.macosxjs.com/?U1kyZGtzeUJJY3M)
+
+[![Dave Mirra Freestyle BMX](https://img.youtube.com/vi/pd1BAq7cYmw/maxresdefault.jpg)](https://ytembed.macosxjs.com/?cGQxQkFxN2NZbXc)
+
+## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
+[WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
+
+[![Wine Windows games on macOS](https://raw.githubusercontent.com/igiteam/igi1-macbook-3d-workstation/refs/heads/main/wine-engine-config.png)](https://github.com/igiteam/wine_engines)
+
+
+## Reference Links
+[https://archive.org/details/psx_mirrarmx](https://archive.org/details/psx_mirrarmx)
+
+[https://archive.org/details/thps-2](https://archive.org/details/thps-2)
+
+[![Dave Mirra Freestyle BMX](https://raw.githubusercontent.com/igiteam/thps2-dave-mirra-freestyle-bmx/refs/heads/main/dave-mirra-bmx-pc-cover.png)](https://archive.org/details/psx_mirrarmx)
+
+[![THPS2](https://raw.githubusercontent.com/igiteam/thps2-dave-mirra-freestyle-bmx/refs/heads/main/tony-hawk-pro-skater-2-pc-cover.png)](https://archive.org/details/thps-2)
+
+
+
+# THPSource2
 
 **A full decompilation of Tony Hawk's Pro Skater 2 rebuilt into a native modern game** [x32|PC|2000] → [x64|PC|Portable]. Any resolution or aspect ratio, up to 240fps, unlimited draw distance, texture upscaling, new game modes and much more. Bring your own copy of the game.
 
@@ -136,6 +164,42 @@ Ideas and suggestions are welcome: post them in [Discussions](https://github.com
 - **SDL3**, **Dear ImGui**, **FFmpeg**, **zlib** and **llvm-mingw**.
 
 The full credits are in [docs/DEVELOPING.md](docs/DEVELOPING.md#credits-in-full), and the licenses in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+
+
+## Dev Environment
+
+**Official White Wii Remote With Nunchuk — Tested And Working — £14.99**
+[https://www.ebay.co.uk/itm/800847189353](https://www.ebay.co.uk/itm/800847189353)
+
+**Infrared Sensor Bar USB for Wii Emulator Remote Motion Detection Setup — £6.69**
+[https://www.ebay.co.uk/itm/227423830875](https://www.ebay.co.uk/itm/227423830875)
+
+**Apple MacBook Pro Retina 15in (2014) i7 2.8GHz 16GB 1TB SSD GT 750M — £120.30**
+[https://www.ebay.co.uk/itm/800844561513](https://www.ebay.co.uk/itm/800844561513)
+
+**WS11WineCX20.0.4 (Wine engine)**
+[https://igiteam.github.io/wine_engines/](https://igiteam.github.io/wine_engines/)
+
+**Official Genuine Sony PS3 PlayStation 3 DualShock 3 Wireless Controller Black — £19.99**
+[https://www.ebay.co.uk/itm/840031043465](https://www.ebay.co.uk/itm/840031043465)
+
+**Amazon Basics 4K HDMI Cable 3m — 18Gbps High Speed with Ethernet, 4K@60Hz, 2160p — £8.44**
+[https://www.ebay.co.uk/itm/327352257557](https://www.ebay.co.uk/itm/327352257557)
+
+**wiimote_nunchuk_macosx**
+[https://github.com/igiteam/wiimote-nunchuk](https://github.com/igiteam/wiimote-nunchuk)
+
+**xbox360_input_gui_py**
+[https://github.com/igiteam/xbox360_input_gui_py](https://github.com/igiteam/xbox360_input_gui_py)
+
+**logitec_mx_mouse_3_macos**
+[https://github.com/igiteam/logitec_mx_mouse_3_macos](https://github.com/igiteam/logitec_mx_mouse_3_macos)
+
+**igi1-macbook-3d-workstation**
+[https://github.com/igiteam/igi1-macbook-3d-workstation](https://github.com/igiteam/igi1-macbook-3d-workstation)
+
+---
 
 ## License
 
